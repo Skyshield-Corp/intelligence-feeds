@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Fraud
-# Updated: 2026-11-28T19:32:57.561255
+# Updated: 2026-11-29T05:41:20.084052
 # URL: https://blocklistproject.github.io/Lists/fraud.txt
 
 # Fraud Blocklist
