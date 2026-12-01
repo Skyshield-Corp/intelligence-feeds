@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Scam
-# Updated: 2026-11-30T06:16:17.240033
+# Updated: 2026-12-01T01:05:04.766804
 # URL: https://blocklistproject.github.io/Lists/scam.txt
 
 # Title: Scam Block List
