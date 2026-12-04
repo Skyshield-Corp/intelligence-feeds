@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Ads
-# Updated: 2026-12-03T14:29:16.839297
+# Updated: 2026-12-04T12:59:33.715305
 # URL: https://blocklistproject.github.io/Lists/ads.txt
 
 # Ads Blocklist
