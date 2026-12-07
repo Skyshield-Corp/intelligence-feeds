@@ -1,5 +1,5 @@
 # Source: AnudeepND - Facebook
-# Updated: 2026-12-06T19:52:53.173237
+# Updated: 2026-12-07T06:18:12.657445
 # URL: https://raw.githubusercontent.com/anudeepND/blacklist/master/facebook.txt
 
 # Host file to block ads, tracking and more! Updated daily
