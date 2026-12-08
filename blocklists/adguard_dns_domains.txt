@@ -1,5 +1,5 @@
 # Source: AdGuard DNS Domains
-# Updated: 2026-12-08T01:17:17.809890
+# Updated: 2026-12-08T23:07:01.589038
 # URL: https://v.firebog.net/hosts/AdguardDNS.txt
 
 # AdguardDNS, parsed and mirrored by https://firebog.net
