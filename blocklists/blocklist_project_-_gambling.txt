@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Gambling
-# Updated: 2026-12-10T02:25:09.328546
+# Updated: 2026-12-11T05:18:49.233071
 # URL: https://blocklistproject.github.io/Lists/gambling.txt
 
 # Gambling Blocklist

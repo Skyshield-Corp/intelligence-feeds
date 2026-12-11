@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Porn
-# Updated: 2026-12-10T02:25:07.276220
+# Updated: 2026-12-11T05:18:48.676628
 # URL: https://blocklistproject.github.io/Lists/porn.txt
 
 # Title: Porn Block List
