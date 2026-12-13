@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Crypto
-# Updated: 2026-12-12T05:08:02.156200
+# Updated: 2026-12-13T03:56:33.003048
 # URL: https://blocklistproject.github.io/Lists/crypto.txt
 
 # Crypto Blocklist
