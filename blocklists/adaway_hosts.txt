@@ -1,5 +1,5 @@
 # Source: AdAway Hosts
-# Updated: 2026-12-13T03:56:30.577173
+# Updated: 2026-12-14T03:16:32.564486
 # URL: https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
 
 # AdAway default blocklist
