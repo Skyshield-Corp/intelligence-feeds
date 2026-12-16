@@ -1,5 +1,5 @@
 # Source: AdAway Hosts
-# Updated: 2026-12-15T09:29:41.950736
+# Updated: 2026-12-16T05:34:39.125986
 # URL: https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
 
 # AdAway default blocklist
@@ -2276,7 +2276,6 @@
 127.0.0.1 tracking.bloomberg.com
 
 # [bluebillywig.com]
-127.0.0.1 cdn.bluebillywig.com
 127.0.0.1 stats.bluebillywig.com
 127.0.0.1 vms.bluebillywig.com
 
@@ -9820,7 +9819,6 @@
 
 # [usefomo.com]
 127.0.0.1 geocode.usefomo.com
-127.0.0.1 www.usefomo.com
 
 # [useinsider.com]
 127.0.0.1 segment.api.useinsider.com
