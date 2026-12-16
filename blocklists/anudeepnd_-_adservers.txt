@@ -1,5 +1,5 @@
 # Source: AnudeepND - Adservers
-# Updated: 2026-12-16T05:34:40.310211
+# Updated: 2026-12-16T20:47:22.305213
 # URL: https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt
 
 # Host file to block ads, tracking and more! Updated daily
