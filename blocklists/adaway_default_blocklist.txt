@@ -1,5 +1,5 @@
 # Source: AdAway Default Blocklist
-# Updated: 2026-12-19T16:32:05.909033
+# Updated: 2026-12-20T03:42:51.482547
 # URL: https://adaway.org/hosts.txt
 
 # AdAway default blocklist
