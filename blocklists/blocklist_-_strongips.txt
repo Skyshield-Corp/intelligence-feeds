@@ -1,5 +1,5 @@
 # Source: Blocklist - StrongIPs
-# Updated: 2026-12-28T21:59:15.526761
+# Updated: 2026-12-29T05:58:21.533363
 # URL: https://lists.blocklist.de/lists/strongips.txt
 
 1.212.225.99
