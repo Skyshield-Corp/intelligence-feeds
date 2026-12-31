@@ -1,5 +1,5 @@
 # Source: Alienvault Reputation Generic
-# Updated: 2026-12-30T19:02:55.248274
+# Updated: 2026-12-31T05:02:48.115962
 # URL: http://reputation.alienvault.com/reputation.generic
 
 
