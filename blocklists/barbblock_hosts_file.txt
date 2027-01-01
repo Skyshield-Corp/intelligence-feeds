@@ -1,5 +1,5 @@
 # Source: BarbBlock Hosts File
-# Updated: 2027-01-01T05:26:48.443518
+# Updated: 2027-01-01T19:27:56.682927
 # URL: https://raw.githubusercontent.com/paulgb/BarbBlock/master/blacklists/hosts-file.txt
 
 # BarbBlock

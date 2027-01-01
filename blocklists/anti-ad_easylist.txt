@@ -1,5 +1,5 @@
 # Source: anti-AD EasyList
-# Updated: 2027-01-01T05:26:44.242913
+# Updated: 2027-01-01T19:27:51.098483
 # URL: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt
 
 !Title: anti-AD

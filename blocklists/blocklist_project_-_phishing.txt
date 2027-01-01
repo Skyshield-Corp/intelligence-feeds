@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Phishing
-# Updated: 2027-01-01T05:26:46.375300
+# Updated: 2027-01-01T19:27:54.375774
 # URL: https://blocklistproject.github.io/Lists/phishing.txt
 
 # Title: Phishing Block List

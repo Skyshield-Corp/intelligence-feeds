@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Piracy
-# Updated: 2027-01-01T05:26:48.315802
+# Updated: 2027-01-01T19:27:56.527128
 # URL: https://blocklistproject.github.io/Lists/piracy.txt
 
 # Title: Piracy Block List
