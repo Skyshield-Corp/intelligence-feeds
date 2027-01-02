@@ -1,5 +1,5 @@
 # Source: Blocklist Project - TikTok
-# Updated: 2027-01-01T19:27:53.081348
+# Updated: 2027-01-02T04:54:16.258746
 # URL: https://blocklistproject.github.io/Lists/tiktok.txt
 
 # Title: Tiktok Block List

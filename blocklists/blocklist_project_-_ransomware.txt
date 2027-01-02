@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Ransomware
-# Updated: 2027-01-01T19:27:52.677116
+# Updated: 2027-01-02T04:54:16.122404
 # URL: https://blocklistproject.github.io/Lists/ransomware.txt
 
 # Title: Ransomware Block List

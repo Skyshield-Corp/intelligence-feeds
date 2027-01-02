@@ -1,5 +1,5 @@
 # Source: Blocklist Project - Abuse
-# Updated: 2027-01-01T19:27:54.606524
+# Updated: 2027-01-02T04:54:16.654551
 # URL: https://blocklistproject.github.io/Lists/abuse.txt
 
 # Title: Abuse Block List
